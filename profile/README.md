@@ -10,7 +10,7 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 
 | Tool | Release | End-to-end tested | On my server | Install as | What it does |
 |---|---|:---:|:---:|---|---|
-| [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 0.4.3 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
+| [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 0.4.4 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
 | [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 0.2.3 | ✅ | ✅ swaps only | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
 | [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 0.5.1 | ✅ | ✅ | Docker container | Says why approved requests never arrived. |
 | [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.1.1 | ❌ | ❌ | Docker container | Approves small requests; holds big TV ones. Dry run only so far. |
