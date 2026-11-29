@@ -6,21 +6,21 @@ Everything here is [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). None of
 
 ## The tools
 
-The container and Python tools are **dry-run by default** and have a `doctor` command that checks your setup (LomboShelf is a Jellyfin plugin and has neither). Each README says how far the tool has been tested. These are early releases: read that before you rely on one.
+The container and Python tools are **dry-run by default** and have a `doctor` command that checks your setup (LomboShelf is a Jellyfin plugin and has neither; LomboVault writes backups even in dry run, which only stops it deleting old ones). Each README says how far the tool has been tested. These are early releases: read that before you rely on one.
 
 | Tool | Release | End-to-end tested | On my server | Install as | What it does |
 |---|---|:---:|:---:|---|---|
-| [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 0.4.2 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD based on what people actually watch (mergerfs). Pins titles to the SSD, moves one title on request, and writes where everything lives for other tools. |
-| [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 0.2.3 | ✅ | ✅ swaps only | Python, on your PC | Uses the discrete graphics card in your main PC to re-encode a library to H.265, then swaps the smaller files in safely. |
-| [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 0.5.0 | ✅ | ✅ | Docker container | Finds requests that were approved but never arrived, and says why. Writes what it found to a file and offers a token-guarded retry call, so your own page can show it. Can also watch a second 4K Radarr, try a second-choice (tagged) indexer when nothing is found, and remove requests that never arrive. |
-| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.1.1 | ❌ | ❌ | Docker container | Approves small Seerr requests by itself and holds TV requests with too many seasons or too large an estimated size for the admin. Run against a real Seerr in dry run only. |
-| [**LomboSaga**](https://github.com/Lombo-Forge/lombo-saga) | 0.1.2 | ✅ | ✅ | Docker container | Keeps Kavita collections for book series filled from rules you write; only ever adds. Checked on a small test library; in use on one small real one. |
-| [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 0.1.0 | ✅ | ❌ | Docker container | Frees Live TV streams that Jellyfin keeps open after the viewer has gone, including a stuck viewer on a shared channel. Checked with a fake channel, not yet with real TV apps. |
-| [**LomboNap**](https://github.com/Lombo-Forge/lombo-nap) | 0.3.1 | ❌ | ✅ | Docker container | Asks "Still watching?" and stops playback nobody is watching; reports what woke your sleeping disks. Each person can have their own limit, changed without a restart through a small file, and it writes a status file for your own page. |
-| [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.2.0 | ✅ | ❌ | Jellyfin plugin | A streaming-style home screen, collection rows and theme for Jellyfin's web client, as a plugin; optional storage badges, Keep and Travelling buttons. |
-| [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.1 | ❌ | ❌ | Docker container | Mirrors titles scheduled for deletion into a "Leaving soon" collection and postpones them on request, through a small token-guarded keep call, with keep history and optional per-person limits. |
-| [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 0.6.1 | ✅ | ✅ | Docker container | Blocks new Jellyfin sign-ins from abroad, with travel windows; fails open. Works after the fact or as a gateway that refuses before sign-in, people can open their own window, and your dashboard can manage trips. |
-| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.1 | ❌ | ❌ | Docker container | Age-encrypted config backups and a restore drill that proves they restore. Refuses to back up onto the same disk, can run your own command around a backup (for a consistent database copy), and writes a status file for monitoring. |
+| [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 0.4.2 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
+| [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 0.2.3 | ✅ | ✅ swaps only | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
+| [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 0.5.0 | ✅ | ✅ | Docker container | Says why approved requests never arrived. |
+| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.1.1 | ❌ | ❌ | Docker container | Approves small requests; holds big TV ones. Dry run only so far. |
+| [**LomboSaga**](https://github.com/Lombo-Forge/lombo-saga) | 0.1.2 | ✅ | ✅ | Docker container | Keeps Kavita book-series collections filled. |
+| [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 0.1.0 | ✅ | ❌ | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
+| [**LomboNap**](https://github.com/Lombo-Forge/lombo-nap) | 0.3.1 | ❌ | ✅ | Docker container | Asks "Still watching?" and stops unattended playback. |
+| [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.2.0 | ✅ | ❌ | Jellyfin plugin | Streaming-style home screen and theme for Jellyfin's web client. |
+| [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.1 | ❌ | ❌ | Docker container | A "Leaving soon" collection, with postponing. |
+| [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 0.6.1 | ✅ | ✅ | Docker container | Blocks new sign-ins from abroad, with travel windows. |
+| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.1 | ❌ | ❌ | Docker container | Encrypted config backups with a restore drill. |
 | [**lombo-jellyfin-template**](https://github.com/Lombo-Forge/lombo-jellyfin-template) | 1.1.2 | – | – | Docker container | Starting point for your own small Jellyfin companion app: tested, containerised, renames itself in one command. |
 | [**lombo**](https://github.com/Lombo-Forge/lombo) | n/a | – | – | – | The hub: plugin repository manifest, brand assets, testing checklists and a one-page site. |
 
