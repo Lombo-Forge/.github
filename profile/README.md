@@ -13,14 +13,14 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 | [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 0.4.4 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
 | [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 0.2.3 | ✅ | ✅ swaps only | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
 | [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 0.5.1 | ✅ | ✅ | Docker container | Says why approved requests never arrived. |
-| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.1.1 | ❌ | ❌ | Docker container | Approves small requests; holds big TV ones. Dry run only so far. |
+| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.1.1 | ✅ | ❌ | Docker container | Approves small requests; holds big TV ones. Dry run only on a live server so far. |
 | [**LomboSaga**](https://github.com/Lombo-Forge/lombo-saga) | 0.1.2 | ✅ | ✅ | Docker container | Keeps Kavita book-series collections filled. |
 | [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 0.1.0 | ✅ | ❌ | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
 | [**LomboNap**](https://github.com/Lombo-Forge/lombo-nap) | 0.3.1 | ❌ | ✅ | Docker container | Asks "Still watching?" and stops unattended playback. |
-| [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.2.0 | ✅ | ❌ | Jellyfin plugin | Streaming-style home screen and theme for Jellyfin's web client. |
+| [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.2.1 | ✅ | ❌ | Jellyfin plugin | Streaming-style home screen and theme for Jellyfin's web client. |
 | [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.2 | ❌ | ❌ | Docker container | A "Leaving soon" collection, with postponing. |
 | [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 0.6.1 | ✅ | ✅ | Docker container | Blocks new sign-ins from abroad, with travel windows. |
-| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.2 | ❌ | ❌ | Docker container | Encrypted config backups with a restore drill. |
+| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.3 | ✅ | ❌ | Docker container | Encrypted config backups with a restore drill. |
 | [**lombo-jellyfin-template**](https://github.com/Lombo-Forge/lombo-jellyfin-template) | 1.1.2 | – | – | Docker container | Starting point for your own small Jellyfin companion app: tested, containerised, renames itself in one command. |
 | [**lombo**](https://github.com/Lombo-Forge/lombo) | n/a | – | – | – | The hub: plugin repository manifest, brand assets, testing checklists and a one-page site. |
 
