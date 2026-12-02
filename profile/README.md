@@ -15,10 +15,10 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 | [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 1.0.0 | ✅ | ✅ | Docker container | Says why approved requests never arrived. |
 | [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.1.1 | ✅ | ❌ | Docker container | Approves small requests; holds big TV ones. Dry run only on a live server so far. |
 | [**LomboSaga**](https://github.com/Lombo-Forge/lombo-saga) | 1.0.0 | ✅ | ✅ | Docker container | Keeps Kavita book-series collections filled. |
-| [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 0.1.0 | ✅ | ❌ | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
+| [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 0.1.0 | ✅ | ✅ | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
 | [**LomboNap**](https://github.com/Lombo-Forge/lombo-nap) | 1.0.0 | ❌ | ✅ | Docker container | Asks "Still watching?" and stops unattended playback. |
 | [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.2.2 | ✅ | ❌ | Jellyfin plugin | Streaming-style home screen and theme for Jellyfin's web client. |
-| [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.2 | ❌ | ❌ | Docker container | A "Leaving soon" collection, with postponing. |
+| [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.2 | ❌ | ✅ | Docker container | A "Leaving soon" collection, with postponing. |
 | [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 1.0.0 | ✅ | ✅ | Docker container | Blocks new sign-ins from abroad, with travel windows. |
 | [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.4 | ✅ | ❌ | Docker container | Encrypted config backups with a restore drill. |
 | [**lombo-jellyfin-template**](https://github.com/Lombo-Forge/lombo-jellyfin-template) | 1.1.2 | – | – | Docker container | Starting point for your own small Jellyfin companion app: tested, containerised, renames itself in one command. |
