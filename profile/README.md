@@ -20,7 +20,7 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 | [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.2.2 | ✅ | ❌ | Jellyfin plugin | Streaming-style home screen and theme for Jellyfin's web client. |
 | [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.2 | ❌ | ✅ | Docker container | A "Leaving soon" collection, with postponing. |
 | [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 1.0.0 | ✅ | ✅ | Docker container | Blocks new sign-ins from abroad, with travel windows. |
-| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.4 | ✅ | ✅ | Docker container | Encrypted config backups with a restore drill. |
+| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.5 | ✅ | ✅ | Docker container | Encrypted config backups with a restore drill. |
 | [**lombo-jellyfin-template**](https://github.com/Lombo-Forge/lombo-jellyfin-template) | 1.1.2 | – | – | Docker container | Starting point for your own small Jellyfin companion app: tested, containerised, renames itself in one command. |
 | [**lombo**](https://github.com/Lombo-Forge/lombo) | n/a | – | – | – | The hub: plugin repository manifest, brand assets, testing checklists and a one-page site. |
 
