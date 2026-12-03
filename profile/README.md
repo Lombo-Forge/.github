@@ -13,7 +13,7 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 | [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 1.0.0 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
 | [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 0.2.4 | ✅ | ✅ swaps only | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
 | [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 1.0.0 | ✅ | ✅ | Docker container | Says why approved requests never arrived. |
-| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.2.0 | ✅ | ✅ | Docker container | Approves small requests; holds big TV ones; pauses when space is low. |
+| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.2.1 | ✅ | ✅ | Docker container | Approves small requests; holds big TV ones; pauses when space is low. |
 | [**LomboSaga**](https://github.com/Lombo-Forge/lombo-saga) | 1.0.0 | ✅ | ✅ | Docker container | Keeps Kavita book-series collections filled. |
 | [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 0.1.0 | ✅ | ✅ | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
 | [**LomboNap**](https://github.com/Lombo-Forge/lombo-nap) | 1.0.0 | ❌ | ✅ | Docker container | Asks "Still watching?" and stops unattended playback. |
