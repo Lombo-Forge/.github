@@ -21,6 +21,11 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 | [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.3 | ✅ | ✅ | Docker container | A "Leaving soon" collection, with postponing. |
 | [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 1.0.0 | ✅ | ✅ | Docker container | Blocks new sign-ins from abroad, with travel windows. |
 | [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.5 | ✅ | ✅ | Docker container | Encrypted config backups with a restore drill. |
+| [**LomboWrapped**](https://github.com/Lombo-Forge/lombo-wrapped) | 0.1.0 | ✅ | ❌ | Docker container | A monthly and yearly viewing summary, posted to Discord or any webhook. Needs the Playback Reporting plugin. |
+| [**LomboGenres**](https://github.com/Lombo-Forge/lombo-genres) | 0.1.0 | ✅ | ❌ | Docker container | One collection per genre, so TV apps can browse by genre. |
+| [**LomboAudit**](https://github.com/Lombo-Forge/lombo-audit) | 0.1.0 | ✅ Jellyfin only | ❌ | Docker container | Weekly read-only audit: missing episodes, duplicates, no English, low bitrate, transcodes. Sonarr and Radarr checks tried against fakes only. |
+| [**LomboIdle**](https://github.com/Lombo-Forge/lombo-idle) | 0.1.0 | ✅ | ❌ | Docker container | Finds accounts nobody has used for months, warns, and can disable them. |
+| [**LomboSubs**](https://github.com/Lombo-Forge/lombo-subs) | 0.1.0 | ✅ | ❌ | Docker container | Chases subtitles Bazarr has been missing for days. Tried without a subtitle provider. |
 | [**lombo-jellyfin-template**](https://github.com/Lombo-Forge/lombo-jellyfin-template) | 1.1.2 | – | – | Docker container | Starting point for your own small Jellyfin companion app: tested, containerised, renames itself in one command. |
 | [**lombo**](https://github.com/Lombo-Forge/lombo) | n/a | – | – | – | The hub: plugin repository manifest, brand assets, testing checklists and a one-page site. |
 
