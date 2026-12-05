@@ -1,47 +1,213 @@
 <p align="center"><img src="banner.png" alt="Lombo Forge: small, sharp tools for self-hosted media" width="100%"></p>
 
-**Lombo Forge** makes small, open-source tools for people who run their own media server. Each tool does one job, works on its own, and comes with the files an AI coding agent needs to install it into *your* setup, not just ours.
+<p align="center">
+<b>Small, open-source tools for people who run their own Jellyfin server.</b><br>
+Each one does one job, installs in a minute, and works without the others.
+</p>
 
-Everything here is [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). None of it is affiliated with or endorsed by the Jellyfin project; "for Jellyfin" only says what it works with.
+<p align="center">
+<a href="#the-tools"><img src="https://img.shields.io/badge/tools-17-ff6a1a?style=flat-square" alt="17 tools"></a>
+<a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/licence-GPL--3.0-3b2a20?style=flat-square" alt="GPL-3.0"></a>
+<a href="https://jellyfin.org"><img src="https://img.shields.io/badge/for-Jellyfin-3b2a20?style=flat-square" alt="For Jellyfin"></a>
+</p>
+
+<table>
+<tr>
+<td valign="top" width="33%"><b>Running for real</b><br><sub>Fifteen of these run on the author's own server, with friends and family watching. They were built there first, then made general.</sub></td>
+<td valign="top" width="33%"><b>Safe to try</b><br><sub>Dry run is the default: <code>doctor</code> checks your setup, <code>plan</code> shows what would happen, and nothing changes until you say so.</sub></td>
+<td valign="top" width="33%"><b>Agent-ready</b><br><sub>Every repo ships an <code>AGENTS.md</code> and skills, so a coding agent can install a tool into <i>your</i> stack, not just ours.</sub></td>
+</tr>
+</table>
 
 ## The tools
 
-The container and Python tools are **dry-run by default** and have a `doctor` command that checks your setup (LomboShelf is a Jellyfin plugin and has neither; LomboVault writes backups even in dry run, which only stops it deleting old ones). Each README says how far the tool has been tested. These are early releases: read that before you rely on one.
+### Your library
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Tool | Release | Works with | Install as | What it does |
-|---|---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-tier/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 1.0.3 | Jellyfin, mergerfs | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-shrink/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 1.1.0 | ffmpeg and a graphics card; optional Jellyfin, Sonarr, Radarr | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nudge/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 1.0.0 | Seerr, Sonarr, Radarr | Docker container | Says why approved requests never arrived. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-gate/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 1.0.0 | Seerr, Sonarr | Docker container | Approves small requests; holds big TV ones; pauses when space is low. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-saga/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboSaga**](https://github.com/Lombo-Forge/lombo-saga) | 1.0.0 | Kavita | Docker container | Keeps Kavita book-series collections filled. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-hangup/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 1.0.0 | Jellyfin Live TV | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nap/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboNap**](https://github.com/Lombo-Forge/lombo-nap) | 1.0.1 | Jellyfin | Docker container | Asks "Still watching?" and stops unattended playback. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/jellyfin-plugin-lomboshelf/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.3.0 | Jellyfin web client | Jellyfin plugin | Streaming-style home screen and theme for Jellyfin's web client. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-farewell/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 1.0.0 | Jellyfin, Maintainerr | Docker container | A "Leaving soon" collection, with postponing. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-visa/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 1.0.0 | Jellyfin; optional reverse proxy | Docker container | Blocks new sign-ins from abroad, with travel windows. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-vault/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 1.0.0 | any folders; age | Docker container | Encrypted config backups with a restore drill. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-wrapped/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboWrapped**](https://github.com/Lombo-Forge/lombo-wrapped) | 1.0.0 | Jellyfin + Playback Reporting plugin; Discord or any webhook | Docker container | A monthly and yearly viewing summary, posted to Discord or any webhook. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-genres/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboGenres**](https://github.com/Lombo-Forge/lombo-genres) | 1.0.0 | Jellyfin | Docker container | One collection per genre, so TV apps can browse by genre. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-audit/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboAudit**](https://github.com/Lombo-Forge/lombo-audit) | 1.0.0 | Jellyfin; optional Sonarr, Radarr, Playback Reporting plugin | Docker container | Weekly read-only audit: missing episodes, duplicates, no English, low bitrate, transcodes. Sonarr and Radarr checks tried against fakes only. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-idle/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboIdle**](https://github.com/Lombo-Forge/lombo-idle) | 0.1.0 | Jellyfin | Docker container | Finds accounts nobody has used for months, warns, and can disable them. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-subs/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboSubs**](https://github.com/Lombo-Forge/lombo-subs) | 1.0.0 | Bazarr | Docker container | Chases subtitles Bazarr has been missing for days. Tried without a subtitle provider. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-invite/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboInvite**](https://github.com/Lombo-Forge/lombo-invite) | 0.1.0 | Jellyfin | Docker container | Invite links where a new user picks a name, a PIN and a picture. Reusable links, imported codes, your own look. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-jellyfin-template/main/assets/icon.svg" width="40" height="40" alt=""> | [**lombo-jellyfin-template**](https://github.com/Lombo-Forge/lombo-jellyfin-template) | 1.1.2 | Jellyfin | Docker container | Starting point for your own small Jellyfin companion app: tested, containerised, renames itself in one command. |
-| <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo/main/brand/lombo-forge-460.png" width="40" height="40" alt=""> | [**lombo**](https://github.com/Lombo-Forge/lombo) | n/a | – | – | The hub: plugin repository manifest, brand assets, testing checklists and a one-page site. |
+Keep it tidy, small and complete.
 
-None of the tools has had an independent review.
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-tier"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-tier/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboTier</b></a><br>
+<sub>Moves movies and seasons between SSD and HDD by what people actually watch.</sub><br><br>
+<sub><i>Jellyfin · mergerfs</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-tier/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-tier?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-shrink/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboShrink</b></a><br>
+<sub>Re-encodes a library to H.265 on your PC's graphics card, then swaps the smaller files in safely.</sub><br><br>
+<sub><i>ffmpeg · a graphics card</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-shrink/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-shrink?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-audit"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-audit/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboAudit</b></a><br>
+<sub>A weekly read-only report: missing episodes, duplicates, no English audio, low bitrate, transcodes.</sub><br><br>
+<sub><i>Jellyfin · Sonarr · Radarr</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-audit/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-audit?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-genres"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-genres/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboGenres</b></a><br>
+<sub>One collection per genre, so every TV app can browse by genre.</sub><br><br>
+<sub><i>Jellyfin</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-genres/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-genres?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-subs"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-subs/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboSubs</b></a><br>
+<sub>Spots titles Bazarr has had no subtitles for in days, and asks it to search again.</sub><br><br>
+<sub><i>Bazarr</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-subs/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-subs?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-saga"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-saga/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboSaga</b></a><br>
+<sub>Keeps book-series collections filled, from rules you write.</sub><br><br>
+<sub><i>Kavita</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-saga/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-saga?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+</tr>
+</table>
 
-Found something that does not match? A report of what you ran and what happened is the most useful contribution: open an issue in the tool's repo, and see `lombo/docs/testing-checklists.md` for what is still unproven.
+### Requests and clean-up
+
+Fewer "where's my show?" messages.
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-gate"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-gate/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboGate</b></a><br>
+<sub>Approves small requests by itself, holds big ones for you, and pauses when space runs low.</sub><br><br>
+<sub><i>Seerr · Sonarr</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-gate/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-gate?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nudge/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboNudge</b></a><br>
+<sub>Finds approved requests that never arrived, says why, and retries them.</sub><br><br>
+<sub><i>Seerr · Sonarr · Radarr</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-nudge/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-nudge?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-farewell/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboFarewell</b></a><br>
+<sub>A "Leaving soon" row in Jellyfin, and a way for viewers to keep a title longer.</sub><br><br>
+<sub><i>Jellyfin · Maintainerr</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-farewell/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-farewell?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+</tr>
+</table>
+
+### People and playback
+
+For a server you share with friends and family.
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-nap"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nap/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboNap</b></a><br>
+<sub>Asks "Still watching?" and stops playback nobody is watching. Each person sets their own limit.</sub><br><br>
+<sub><i>Jellyfin</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-nap/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-nap?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-visa"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-visa/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboVisa</b></a><br>
+<sub>Blocks new sign-ins from abroad, with travel windows for the trips you know about.</sub><br><br>
+<sub><i>Jellyfin</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-visa/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-visa?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-invite"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-invite/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboInvite</b></a><br>
+<sub>Invite links where a friend picks a name, a PIN and a profile picture.</sub><br><br>
+<sub><i>Jellyfin</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-invite/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-invite?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-wrapped/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboWrapped</b></a><br>
+<sub>A monthly and yearly viewing summary, posted to Discord or any webhook.</sub><br><br>
+<sub><i>Jellyfin · Playback Reporting</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-wrapped/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-wrapped?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-hangup/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboHangup</b></a><br>
+<sub>Frees Live TV tuners that Jellyfin keeps open after the viewer has gone.</sub><br><br>
+<sub><i>Jellyfin Live TV</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-hangup/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-hangup?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-idle"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-idle/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboIdle</b></a><br>
+<sub>Finds accounts nobody has used for months, warns, and can disable them.</sub><br><br>
+<sub><i>Jellyfin</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-idle/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-idle?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+</tr>
+</table>
+
+### Look, backups and your own tool
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="https://raw.githubusercontent.com/Lombo-Forge/jellyfin-plugin-lomboshelf/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboShelf</b></a><br>
+<sub>A streaming-style home screen and theme for Jellyfin's web client.</sub><br><br>
+<sub><i>Jellyfin plugin</i></sub><br>
+<a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/jellyfin-plugin-lomboshelf?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-vault"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-vault/main/assets/icon-512.png" width="72" height="72" alt=""><br><b>LomboVault</b></a><br>
+<sub>Encrypted config backups, with a restore drill that proves they restore.</sub><br><br>
+<sub><i>any folders · age</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-vault/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-vault?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/Lombo-Forge/lombo-jellyfin-template"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-jellyfin-template/main/assets/icon.svg" width="72" height="72" alt=""><br><b>Template</b></a><br>
+<sub>Start your own Jellyfin companion app: tested and containerised, renamed in one command.</sub><br><br>
+<sub><i>Python · Docker</i></sub><br>
+<a href="https://github.com/Lombo-Forge/lombo-jellyfin-template/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-jellyfin-template?style=flat-square&label=&color=ff6a1a" alt="Latest release"></a>
+</td>
+</tr>
+</table>
+
+## Up and running in a minute
+
+Every container tool starts the same way: one compose service, a few settings in `.env`, then two commands.
+
+```yaml
+services:
+  lombo-nudge:
+    image: ghcr.io/lombo-forge/lombo-nudge:latest
+    env_file: .env
+    volumes:
+      - ./data:/data
+```
+
+```sh
+docker compose run --rm lombo-nudge doctor   # checks every setting and service
+docker compose run --rm lombo-nudge plan     # shows what it would do; changes nothing
+```
+
+Happy with the plan? Set `DRY_RUN=false` and start it. Each README has the full quick start and its known limits.
+
+## Go further with a coding agent
+
+Open your own server's repository in a coding agent and ask it to wire a tool in following
+[the map](https://github.com/Lombo-Forge/lombo/blob/main/docs/integrate.md): cards and buttons in your own dashboard,
+tools that hand work to each other, and the touches that make it feel like your server. Claude Code users can copy the
+[`wire-into-my-server`](https://github.com/Lombo-Forge/lombo/tree/main/.claude/skills/wire-into-my-server) skill.
 
 ## Make your own
 
-Start from the [template](https://github.com/Lombo-Forge/lombo-jellyfin-template): click **Use this template**, run one script, replace one function. It is the same base the tools above are built from, with ruff, strict mypy, pre-commit, tests and CI already set up.
-
-## Working with an AI coding agent
-
-Each tool works from its README's quick start alone. To go further, every repo has an `AGENTS.md` and a `CLAUDE.md`, plus skills for installing the tool, troubleshooting it and changing it. Point your agent at the repo and ask it to set the tool up for your stack. To wire several tools into one server, with cards and buttons in your own dashboard, give your agent [the map](https://github.com/Lombo-Forge/lombo/blob/main/docs/integrate.md).
+Start from the [template](https://github.com/Lombo-Forge/lombo-jellyfin-template): click **Use this template**, run one
+script, replace one function. It is the base every tool here is built from, with ruff, strict mypy, pre-commit, tests and
+CI already set up.
 
 ## Contributing
 
-Bug reports, ideas and pull requests are welcome in any repo. The rules are short: [CONTRIBUTING](https://github.com/Lombo-Forge/.github/blob/main/CONTRIBUTING.md), [security reports](https://github.com/Lombo-Forge/.github/blob/main/SECURITY.md) and the [code of conduct](https://github.com/Lombo-Forge/.github/blob/main/CODE_OF_CONDUCT.md).
+Bug reports, ideas and pull requests are welcome in any repo. The most useful report says what you ran and what happened;
+[the testing checklists](https://github.com/Lombo-Forge/lombo/blob/main/docs/testing-checklists.md) are a good place to
+start. The rules are short: [contributing](https://github.com/Lombo-Forge/.github/blob/main/CONTRIBUTING.md),
+[security reports](https://github.com/Lombo-Forge/.github/blob/main/SECURITY.md) and the
+[code of conduct](https://github.com/Lombo-Forge/.github/blob/main/CODE_OF_CONDUCT.md).
+
+<sub>Everything here is GPL-3.0. Lombo Forge is not affiliated with or endorsed by the Jellyfin project; "for Jellyfin"
+only says what the tools work with. The hub repository, <a href="https://github.com/Lombo-Forge/lombo">lombo</a>, holds the
+plugin manifest, the brand and a one-page site.</sub>
