@@ -9,7 +9,6 @@ Each one does one job, installs in a minute, and works without the others.
 <a href="#the-tools"><img src="https://img.shields.io/badge/tools-17-ff6a1a?style=flat-square" alt="17 tools"></a>
 <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/licence-GPL--3.0-3b2a20?style=flat-square" alt="GPL-3.0"></a>
 <a href="https://jellyfin.org"><img src="https://img.shields.io/badge/for-Jellyfin-3b2a20?style=flat-square" alt="For Jellyfin"></a>
-<a href="https://ko-fi.com/datlombardo"><img src="https://img.shields.io/badge/support-Ko--fi-3b2a20?style=flat-square" alt="Support on Ko-fi"></a>
 </p>
 
 <table>

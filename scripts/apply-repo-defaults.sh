@@ -1,5 +1,5 @@
 #!/bin/sh
-# Give every repo in the organisation the standard defaults:
+# Give every repo in the organization the standard defaults:
 #   - the "Protect main" ruleset (rulesets/protect-main.json)
 #   - "Automatically delete head branches" after a pull request is merged (restorable from the PR)
 #   - workflows from every outside contributor's pull request wait for the owner's approval
@@ -11,7 +11,7 @@
 #                                                  one repo, plus required CI checks (job names)
 #   add --dry-run to see what would happen
 #
-# Why a script: organisation-wide rulesets and defaults need the paid GitHub Team plan, so on the Free
+# Why a script: organization-wide rulesets and defaults need the paid GitHub Team plan, so on the Free
 # plan each repo gets its own copy. Run this after creating a repo. Needs `gh` logged in as an org admin.
 set -eu
 cd "$(dirname "$0")/.."
