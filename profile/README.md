@@ -22,17 +22,17 @@ All of these apps install in minutes, and are easily expandable to the stretch o
 
 ## Where these come from
 
-Every tool here started as code inside one real media server: a Jellyfin server that friends and family use every day,
+Every app here started as code inside one real media server: a Jellyfin server that friends and family use every day,
 with Sonarr, Radarr, Seerr, Bazarr and Kavita around it. When a piece of that code had proved itself, it was pulled out,
 made general, tested and released. The server then switched to the released version and deleted its own: fourteen of
 these tools run it today, and about 5,000 lines of its home-grown code are gone.
 
 So each one answers a problem that really happened there:
 
-- the SSD filling up while seasons nobody watched sat on it: **Tier**
-- requests approved weeks ago that never arrived: **Nudge**
-- a TV left playing all night: **Nap**
-- sign-ins from countries nobody in the house lives in: **Visa**
+- an SSD full of titles nobody watches while the ones people do watch sit on the HDDs: **Tier**
+- requests that were approved but never showed up: **Nudge**
+- a TV playing for hours with nobody touching it: **Nap**
+- new sign-ins from countries nobody on the server lives in: **Visa**
 - backups that had never been restored: **Vault**
 
 They are written with an AI coding assistant and held to the same bar as anything else on that server: tests in CI on
@@ -50,7 +50,7 @@ Keep it tidy, small and complete.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-tier"><img src="cards/tier-tile.png" height="80" alt="LomboTier"></a>
 <br><br>
-Moves movies and seasons between SSD and HDD by what people actually watch.
+Moves movies and seasons between SSD and HDD based on what people actually watch (mergerfs).
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20%C2%B7%20mergerfs-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin · mergerfs">
 <br><br>
@@ -61,7 +61,7 @@ Moves movies and seasons between SSD and HDD by what people actually watch.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="cards/shrink-tile.png" height="80" alt="LomboShrink"></a>
 <br><br>
-Re-encodes a library to H.265 on your PC's graphics card, then swaps the smaller files in safely.
+Re-encodes a library to H.265 on your main PC's graphics card, then swaps the smaller files in safely.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-ffmpeg%20%C2%B7%20a%20graphics%20card-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with ffmpeg · a graphics card">
 <br><br>
@@ -85,7 +85,7 @@ A weekly read-only report: missing episodes, duplicates, no English audio, low b
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-genres"><img src="cards/genres-tile.png" height="80" alt="LomboGenres"></a>
 <br><br>
-One collection per genre, so every TV app can browse by genre.
+Keeps one Jellyfin collection per genre, so every TV app can browse by genre.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
 <br><br>
@@ -96,7 +96,7 @@ One collection per genre, so every TV app can browse by genre.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-subs"><img src="cards/subs-tile.png" height="80" alt="LomboSubs"></a>
 <br><br>
-Spots titles Bazarr has had no subtitles for in days, and asks it to search again.
+Finds titles Bazarr has had no subtitles for in over a week, and asks it to search again.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Bazarr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Bazarr">
 <br><br>
@@ -107,7 +107,7 @@ Spots titles Bazarr has had no subtitles for in days, and asks it to search agai
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-saga"><img src="cards/saga-tile.png" height="80" alt="LomboSaga"></a>
 <br><br>
-Keeps book-series collections filled, from rules you write.
+Keeps Kavita collections for book series filled, from rules you write.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Kavita-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Kavita">
 <br><br>
@@ -127,7 +127,7 @@ Fewer "where's my show?" messages.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-gate"><img src="cards/gate-tile.png" height="80" alt="LomboGate"></a>
 <br><br>
-Approves small requests by itself, holds big ones for you, and pauses when space runs low.
+Approves small Seerr requests by itself, holds big TV requests for you, and pauses when space runs low.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Seerr%20%C2%B7%20Sonarr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Seerr · Sonarr">
 <br><br>
@@ -138,7 +138,7 @@ Approves small requests by itself, holds big ones for you, and pauses when space
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="cards/nudge-tile.png" height="80" alt="LomboNudge"></a>
 <br><br>
-Finds approved requests that never arrived, says why, and retries them.
+Finds approved Seerr requests that never arrived, says why, and retries them.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Seerr%20%C2%B7%20Sonarr%20%C2%B7%20Radarr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Seerr · Sonarr · Radarr">
 <br><br>
@@ -149,7 +149,7 @@ Finds approved requests that never arrived, says why, and retries them.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="cards/farewell-tile.png" height="80" alt="LomboFarewell"></a>
 <br><br>
-A "Leaving soon" row in Jellyfin, and a way for viewers to keep a title longer.
+A "Leaving soon" row in Jellyfin for titles about to be deleted, and a way to keep one longer.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20%C2%B7%20Maintainerr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin · Maintainerr">
 <br><br>
@@ -169,7 +169,7 @@ For a server you share with friends and family.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-nap"><img src="cards/nap-tile.png" height="80" alt="LomboNap"></a>
 <br><br>
-Asks "Still watching?" and stops playback nobody is watching. Each person sets their own limit.
+Asks "Still watching?", stops playback nobody is watching, and reports what woke your sleeping disks.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
 <br><br>
@@ -180,7 +180,7 @@ Asks "Still watching?" and stops playback nobody is watching. Each person sets t
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-visa"><img src="cards/visa-tile.png" height="80" alt="LomboVisa"></a>
 <br><br>
-Blocks new sign-ins from abroad, with travel windows for the trips you know about.
+Blocks new Jellyfin sign-ins from abroad, with travel windows for the trips you know about.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
 <br><br>
@@ -191,7 +191,7 @@ Blocks new sign-ins from abroad, with travel windows for the trips you know abou
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-invite"><img src="cards/invite-tile.png" height="80" alt="LomboInvite"></a>
 <br><br>
-Invite links where a friend picks a name, a PIN and a profile picture.
+Invite links for Jellyfin: a friend picks a name, a PIN and a profile picture.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
 <br><br>
@@ -204,7 +204,7 @@ Invite links where a friend picks a name, a PIN and a profile picture.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="cards/wrapped-tile.png" height="80" alt="LomboWrapped"></a>
 <br><br>
-A monthly and yearly viewing summary, posted to Discord or any webhook.
+A monthly and yearly viewing summary for Jellyfin, posted to Discord or any webhook.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20%C2%B7%20Playback%20Reporting-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin · Playback Reporting">
 <br><br>
@@ -215,7 +215,7 @@ A monthly and yearly viewing summary, posted to Discord or any webhook.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="cards/hangup-tile.png" height="80" alt="LomboHangup"></a>
 <br><br>
-Frees Live TV tuners that Jellyfin keeps open after the viewer has gone.
+Frees Live TV tuner slots that Jellyfin keeps open after the viewer has gone.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20Live%20TV-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin Live TV">
 <br><br>
@@ -226,7 +226,7 @@ Frees Live TV tuners that Jellyfin keeps open after the viewer has gone.
 <br>
 <a href="https://github.com/Lombo-Forge/lombo-idle"><img src="cards/idle-tile.png" height="80" alt="LomboIdle"></a>
 <br><br>
-Finds accounts nobody has used for months, warns, and can disable them.
+Finds Jellyfin accounts nobody has used for months, warns, and can disable them.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
 <br><br>
@@ -244,7 +244,7 @@ Finds accounts nobody has used for months, warns, and can disable them.
 <br>
 <a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="cards/shelf-tile.png" height="80" alt="LomboShelf"></a>
 <br><br>
-A streaming-style home screen and theme for Jellyfin's web client.
+A streaming-style home screen, collection rows and theme for Jellyfin's web client, as a plugin.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20plugin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin plugin">
 <br><br>
