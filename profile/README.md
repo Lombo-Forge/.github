@@ -26,6 +26,7 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 | [**LomboAudit**](https://github.com/Lombo-Forge/lombo-audit) | 0.1.0 | ✅ Jellyfin only | ❌ | Docker container | Weekly read-only audit: missing episodes, duplicates, no English, low bitrate, transcodes. Sonarr and Radarr checks tried against fakes only. |
 | [**LomboIdle**](https://github.com/Lombo-Forge/lombo-idle) | 0.1.0 | ✅ | ❌ | Docker container | Finds accounts nobody has used for months, warns, and can disable them. |
 | [**LomboSubs**](https://github.com/Lombo-Forge/lombo-subs) | 0.1.0 | ✅ | ❌ | Docker container | Chases subtitles Bazarr has been missing for days. Tried without a subtitle provider. |
+| [**LomboInvite**](https://github.com/Lombo-Forge/lombo-invite) | 0.1.0 | ✅ | ❌ | Docker container | Invite links where a new user picks a name, a PIN and a picture. Reusable links, imported codes, your own look. |
 | [**lombo-jellyfin-template**](https://github.com/Lombo-Forge/lombo-jellyfin-template) | 1.1.2 | – | – | Docker container | Starting point for your own small Jellyfin companion app: tested, containerised, renames itself in one command. |
 | [**lombo**](https://github.com/Lombo-Forge/lombo) | n/a | – | – | – | The hub: plugin repository manifest, brand assets, testing checklists and a one-page site. |
 
