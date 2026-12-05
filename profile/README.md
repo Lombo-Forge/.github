@@ -27,10 +27,9 @@ Keep it tidy, small and complete.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-tier"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-tier/main/assets/banner.png" width="100%" alt="LomboTier"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-tier"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-tier/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-tier">LomboTier</a></h3>
 Moves movies and seasons between SSD and HDD by what people actually watch.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20%C2%B7%20mergerfs-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin · mergerfs">
@@ -38,10 +37,9 @@ Moves movies and seasons between SSD and HDD by what people actually watch.
 <a href="https://github.com/Lombo-Forge/lombo-tier/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-tier?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-shrink/main/assets/banner.png" width="100%" alt="LomboShrink"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-shrink/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-shrink">LomboShrink</a></h3>
 Re-encodes a library to H.265 on your PC's graphics card, then swaps the smaller files in safely.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-ffmpeg%20%C2%B7%20a%20graphics%20card-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with ffmpeg · a graphics card">
@@ -49,10 +47,11 @@ Re-encodes a library to H.265 on your PC's graphics card, then swaps the smaller
 <a href="https://github.com/Lombo-Forge/lombo-shrink/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-shrink?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-audit"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-audit/main/assets/banner.png" width="100%" alt="LomboAudit"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-audit"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-audit/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-audit">LomboAudit</a></h3>
 A weekly read-only report: missing episodes, duplicates, no English audio, low bitrate, transcodes.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20%C2%B7%20Sonarr%20%C2%B7%20Radarr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin · Sonarr · Radarr">
@@ -60,12 +59,9 @@ A weekly read-only report: missing episodes, duplicates, no English audio, low b
 <a href="https://github.com/Lombo-Forge/lombo-audit/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-audit?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-genres"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-genres/main/assets/banner.png" width="100%" alt="LomboGenres"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-genres"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-genres/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-genres">LomboGenres</a></h3>
 One collection per genre, so every TV app can browse by genre.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
@@ -73,10 +69,11 @@ One collection per genre, so every TV app can browse by genre.
 <a href="https://github.com/Lombo-Forge/lombo-genres/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-genres?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-subs"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-subs/main/assets/banner.png" width="100%" alt="LomboSubs"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-subs"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-subs/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-subs">LomboSubs</a></h3>
 Spots titles Bazarr has had no subtitles for in days, and asks it to search again.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Bazarr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Bazarr">
@@ -84,10 +81,9 @@ Spots titles Bazarr has had no subtitles for in days, and asks it to search agai
 <a href="https://github.com/Lombo-Forge/lombo-subs/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-subs?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-saga"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-saga/main/assets/banner.png" width="100%" alt="LomboSaga"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-saga"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-saga/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-saga">LomboSaga</a></h3>
 Keeps book-series collections filled, from rules you write.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Kavita-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Kavita">
@@ -104,10 +100,9 @@ Fewer "where's my show?" messages.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-gate"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-gate/main/assets/banner.png" width="100%" alt="LomboGate"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-gate"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-gate/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-gate">LomboGate</a></h3>
 Approves small requests by itself, holds big ones for you, and pauses when space runs low.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Seerr%20%C2%B7%20Sonarr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Seerr · Sonarr">
@@ -115,10 +110,9 @@ Approves small requests by itself, holds big ones for you, and pauses when space
 <a href="https://github.com/Lombo-Forge/lombo-gate/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-gate?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nudge/main/assets/banner.png" width="100%" alt="LomboNudge"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nudge/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-nudge">LomboNudge</a></h3>
 Finds approved requests that never arrived, says why, and retries them.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Seerr%20%C2%B7%20Sonarr%20%C2%B7%20Radarr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Seerr · Sonarr · Radarr">
@@ -126,10 +120,11 @@ Finds approved requests that never arrived, says why, and retries them.
 <a href="https://github.com/Lombo-Forge/lombo-nudge/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-nudge?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%" colspan="2">
+<a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-farewell/main/assets/banner.png" width="50%" alt="LomboFarewell"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-farewell/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-farewell">LomboFarewell</a></h3>
 A "Leaving soon" row in Jellyfin, and a way for viewers to keep a title longer.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20%C2%B7%20Maintainerr-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin · Maintainerr">
@@ -146,10 +141,9 @@ For a server you share with friends and family.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-nap"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nap/main/assets/banner.png" width="100%" alt="LomboNap"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-nap"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-nap/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-nap">LomboNap</a></h3>
 Asks "Still watching?" and stops playback nobody is watching. Each person sets their own limit.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
@@ -157,10 +151,9 @@ Asks "Still watching?" and stops playback nobody is watching. Each person sets t
 <a href="https://github.com/Lombo-Forge/lombo-nap/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-nap?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-visa"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-visa/main/assets/banner.png" width="100%" alt="LomboVisa"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-visa"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-visa/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-visa">LomboVisa</a></h3>
 Blocks new sign-ins from abroad, with travel windows for the trips you know about.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
@@ -168,10 +161,11 @@ Blocks new sign-ins from abroad, with travel windows for the trips you know abou
 <a href="https://github.com/Lombo-Forge/lombo-visa/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-visa?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-invite"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-invite/main/assets/banner.png" width="100%" alt="LomboInvite"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-invite"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-invite/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-invite">LomboInvite</a></h3>
 Invite links where a friend picks a name, a PIN and a profile picture.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
@@ -179,12 +173,9 @@ Invite links where a friend picks a name, a PIN and a profile picture.
 <a href="https://github.com/Lombo-Forge/lombo-invite/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-invite?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-wrapped/main/assets/banner.png" width="100%" alt="LomboWrapped"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-wrapped/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-wrapped">LomboWrapped</a></h3>
 A monthly and yearly viewing summary, posted to Discord or any webhook.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20%C2%B7%20Playback%20Reporting-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin · Playback Reporting">
@@ -192,10 +183,11 @@ A monthly and yearly viewing summary, posted to Discord or any webhook.
 <a href="https://github.com/Lombo-Forge/lombo-wrapped/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-wrapped?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-hangup/main/assets/banner.png" width="100%" alt="LomboHangup"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-hangup/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-hangup">LomboHangup</a></h3>
 Frees Live TV tuners that Jellyfin keeps open after the viewer has gone.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20Live%20TV-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin Live TV">
@@ -203,10 +195,9 @@ Frees Live TV tuners that Jellyfin keeps open after the viewer has gone.
 <a href="https://github.com/Lombo-Forge/lombo-hangup/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-hangup?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-idle"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-idle/main/assets/banner.png" width="100%" alt="LomboIdle"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-idle"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-idle/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-idle">LomboIdle</a></h3>
 Finds accounts nobody has used for months, warns, and can disable them.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin">
@@ -221,10 +212,9 @@ Finds accounts nobody has used for months, warns, and can disable them.
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="https://raw.githubusercontent.com/Lombo-Forge/jellyfin-plugin-lomboshelf/main/assets/banner.png" width="100%" alt="LomboShelf"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="https://raw.githubusercontent.com/Lombo-Forge/jellyfin-plugin-lomboshelf/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf">LomboShelf</a></h3>
 A streaming-style home screen and theme for Jellyfin's web client.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Jellyfin%20plugin-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Jellyfin plugin">
@@ -232,10 +222,9 @@ A streaming-style home screen and theme for Jellyfin's web client.
 <a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/jellyfin-plugin-lomboshelf?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/Lombo-Forge/lombo-vault"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-vault/main/assets/banner.png" width="100%" alt="LomboVault"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-vault"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-vault/main/assets/icon-512.png" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-vault">LomboVault</a></h3>
 Encrypted config backups, with a restore drill that proves they restore.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-any%20folders%20%C2%B7%20age-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with any folders · age">
@@ -243,10 +232,11 @@ Encrypted config backups, with a restore drill that proves they restore.
 <a href="https://github.com/Lombo-Forge/lombo-vault/releases/latest"><img src="https://img.shields.io/github/v/release/Lombo-Forge/lombo-vault?style=for-the-badge&label=release&color=ff6a1a&labelColor=4a3426" alt="Latest release"></a>
 <br><br>
 </td>
-<td align="center" valign="top" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%" colspan="2">
+<a href="https://github.com/Lombo-Forge/lombo-jellyfin-template"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-jellyfin-template/main/assets/banner.svg" width="50%" alt="Template"></a>
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-jellyfin-template"><img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-jellyfin-template/main/assets/icon.svg" width="84" height="84" alt=""></a>
-<h3><a href="https://github.com/Lombo-Forge/lombo-jellyfin-template">Template</a></h3>
 Start your own Jellyfin companion app: tested and containerised, renamed in one command.
 <br><br>
 <img src="https://img.shields.io/badge/works%20with-Python%20%C2%B7%20Docker-2b211b?style=for-the-badge&labelColor=4a3426" alt="Works with Python · Docker">
