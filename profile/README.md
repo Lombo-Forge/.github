@@ -10,19 +10,19 @@ The container and Python tools are **dry-run by default** and have a `doctor` co
 
 | Tool | Release | End-to-end tested | On my server | Install as | What it does |
 |---|---|:---:|:---:|---|---|
-| [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 1.0.1 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
-| [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 0.2.4 | ✅ | ✅ swaps only | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
+| [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 1.0.2 | ✅ | ✅ | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
+| [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 1.0.0 | ✅ | ✅ swaps only | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
 | [**LomboNudge**](https://github.com/Lombo-Forge/lombo-nudge) | 1.0.0 | ✅ | ✅ | Docker container | Says why approved requests never arrived. |
-| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 0.2.2 | ✅ | ✅ | Docker container | Approves small requests; holds big TV ones; pauses when space is low. |
+| [**LomboGate**](https://github.com/Lombo-Forge/lombo-gate) | 1.0.0 | ✅ | ✅ | Docker container | Approves small requests; holds big TV ones; pauses when space is low. |
 | [**LomboSaga**](https://github.com/Lombo-Forge/lombo-saga) | 1.0.0 | ✅ | ✅ | Docker container | Keeps Kavita book-series collections filled. |
-| [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 0.1.0 | ✅ | ✅ | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
+| [**LomboHangup**](https://github.com/Lombo-Forge/lombo-hangup) | 1.0.0 | ✅ | ✅ | Docker container | Frees stuck Live TV streams. Tried with a fake channel, not real TV apps. |
 | [**LomboNap**](https://github.com/Lombo-Forge/lombo-nap) | 1.0.1 | ❌ | ✅ | Docker container | Asks "Still watching?" and stops unattended playback. |
 | [**LomboShelf**](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | 0.3.0 | ✅ | ❌ | Jellyfin plugin | Streaming-style home screen and theme for Jellyfin's web client. |
-| [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 0.3.3 | ✅ | ✅ | Docker container | A "Leaving soon" collection, with postponing. |
+| [**LomboFarewell**](https://github.com/Lombo-Forge/lombo-farewell) | 1.0.0 | ✅ | ✅ | Docker container | A "Leaving soon" collection, with postponing. |
 | [**LomboVisa**](https://github.com/Lombo-Forge/lombo-visa) | 1.0.0 | ✅ | ✅ | Docker container | Blocks new sign-ins from abroad, with travel windows. |
-| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 0.3.5 | ✅ | ✅ | Docker container | Encrypted config backups with a restore drill. |
+| [**LomboVault**](https://github.com/Lombo-Forge/lombo-vault) | 1.0.0 | ✅ | ✅ | Docker container | Encrypted config backups with a restore drill. |
 | [**LomboWrapped**](https://github.com/Lombo-Forge/lombo-wrapped) | 0.1.0 | ✅ | ❌ | Docker container | A monthly and yearly viewing summary, posted to Discord or any webhook. Needs the Playback Reporting plugin. |
-| [**LomboGenres**](https://github.com/Lombo-Forge/lombo-genres) | 0.1.0 | ✅ | ❌ | Docker container | One collection per genre, so TV apps can browse by genre. |
+| [**LomboGenres**](https://github.com/Lombo-Forge/lombo-genres) | 1.0.0 | ✅ | ❌ | Docker container | One collection per genre, so TV apps can browse by genre. |
 | [**LomboAudit**](https://github.com/Lombo-Forge/lombo-audit) | 0.1.0 | ✅ Jellyfin only | ❌ | Docker container | Weekly read-only audit: missing episodes, duplicates, no English, low bitrate, transcodes. Sonarr and Radarr checks tried against fakes only. |
 | [**LomboIdle**](https://github.com/Lombo-Forge/lombo-idle) | 0.1.0 | ✅ | ❌ | Docker container | Finds accounts nobody has used for months, warns, and can disable them. |
 | [**LomboSubs**](https://github.com/Lombo-Forge/lombo-subs) | 0.1.0 | ✅ | ❌ | Docker container | Chases subtitles Bazarr has been missing for days. Tried without a subtitle provider. |
