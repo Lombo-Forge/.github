@@ -8,7 +8,7 @@ Everything here is [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). None of
 
 The container and Python tools are **dry-run by default** and have a `doctor` command that checks your setup (LomboShelf is a Jellyfin plugin and has neither; LomboVault writes backups even in dry run, which only stops it deleting old ones). Each README says how far the tool has been tested. These are early releases: read that before you rely on one.
 
-| | Tool | Release | Works with | Install as | What it does |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Tool | Release | Works with | Install as | What it does |
 |---|---|---|---|---|---|
 | <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-tier/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboTier**](https://github.com/Lombo-Forge/lombo-tier) | 1.0.3 | Jellyfin, mergerfs | Docker container | Moves movies and seasons between SSD and HDD by what people watch. |
 | <img src="https://raw.githubusercontent.com/Lombo-Forge/lombo-shrink/main/assets/icon-512.png" width="40" height="40" alt=""> | [**LomboShrink**](https://github.com/Lombo-Forge/lombo-shrink) | 1.1.0 | ffmpeg and a graphics card; optional Jellyfin, Sonarr, Radarr | Python, on your PC | Re-encodes a library to H.265 on your PC's graphics card. |
