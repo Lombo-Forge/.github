@@ -1,8 +1,8 @@
 <p align="center"><img src="banner.png" alt="Lombo Forge: small, sharp tools for self-hosted media" width="100%"></p>
 
 <p align="center">
-<b>Small, open-source tools for people who run their own Jellyfin server.</b><br>
-Each one does one job, installs in a minute, and works without the others.
+<b>Single-purpose, open-source tools for people who want to take their own Jellyfin server or media server to the next level.</b><br>
+All of these apps install in minutes, and are easily expandable to the stretch of your imagination!
 </p>
 
 <p align="center">
