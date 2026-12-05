@@ -14,11 +14,29 @@ All of these apps install in minutes, and are easily expandable to the stretch o
 
 <table>
 <tr>
-<td valign="top" width="33%"><b>Running for real</b><br><sub>Fifteen of these run on the author's own server, with friends and family watching. They were built there first, then made general.</sub></td>
+<td valign="top" width="33%"><b>Built for a reason</b><br><sub>Each tool solved a specific problem on a real server first. None was made to fill out a list.</sub></td>
+<td valign="top" width="33%"><b>Proven in production</b><br><sub>Fourteen run the author's live server every day, with friends and family watching, on the same releases you download.</sub></td>
 <td valign="top" width="33%"><b>Safe to try</b><br><sub>Dry run is the default: <code>doctor</code> checks your setup, <code>plan</code> shows what would happen, and nothing changes until you say so.</sub></td>
-<td valign="top" width="33%"><b>Agent-ready</b><br><sub>Every repo ships an <code>AGENTS.md</code> and skills, so a coding agent can install a tool into <i>your</i> stack, not just ours.</sub></td>
 </tr>
 </table>
+
+## Where these come from
+
+Every tool here started as code inside one real media server: a Jellyfin server that friends and family use every day,
+with Sonarr, Radarr, Seerr, Bazarr and Kavita around it. When a piece of that code had proved itself, it was pulled out,
+made general, tested and released. The server then switched to the released version and deleted its own: fourteen of
+these tools run it today, and about 5,000 lines of its home-grown code are gone.
+
+So each one answers a problem that really happened there:
+
+- the SSD filling up while seasons nobody watched sat on it: **Tier**
+- requests approved weeks ago that never arrived: **Nudge**
+- a TV left playing all night: **Nap**
+- sign-ins from countries nobody in the house lives in: **Visa**
+- backups that had never been restored: **Vault**
+
+They are written with an AI coding assistant and held to the same bar as anything else on that server: tests in CI on
+every change, a real run before every release, and a "Known limits" list in every README for what has not been tested.
 
 ## The tools
 
@@ -280,6 +298,7 @@ Happy with the plan? Set `DRY_RUN=false` and start it. Each README has the full 
 
 ## Go further with a coding agent
 
+Every repo ships an `AGENTS.md` and skills, so a coding agent can install a tool into *your* stack, not just ours.
 Open your own server's repository in a coding agent and ask it to wire a tool in following
 [the map](https://github.com/Lombo-Forge/lombo/blob/main/docs/integrate.md): cards and buttons in your own dashboard,
 tools that hand work to each other, and the touches that make it feel like your server. Claude Code users can copy the
