@@ -29,7 +29,7 @@ Keep it tidy, small and complete.
 <tr>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-tier"><img src="cards/tier.png" height="80" alt="LomboTier"></a>
+<a href="https://github.com/Lombo-Forge/lombo-tier"><img src="cards/tier-tile.png" height="80" alt="LomboTier"></a>
 <br><br>
 Moves movies and seasons between SSD and HDD by what people actually watch.
 <br><br>
@@ -40,7 +40,7 @@ Moves movies and seasons between SSD and HDD by what people actually watch.
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="cards/shrink.png" height="80" alt="LomboShrink"></a>
+<a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="cards/shrink-tile.png" height="80" alt="LomboShrink"></a>
 <br><br>
 Re-encodes a library to H.265 on your PC's graphics card, then swaps the smaller files in safely.
 <br><br>
@@ -51,7 +51,7 @@ Re-encodes a library to H.265 on your PC's graphics card, then swaps the smaller
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-audit"><img src="cards/audit.png" height="80" alt="LomboAudit"></a>
+<a href="https://github.com/Lombo-Forge/lombo-audit"><img src="cards/audit-tile.png" height="80" alt="LomboAudit"></a>
 <br><br>
 A weekly read-only report: missing episodes, duplicates, no English audio, low bitrate, transcodes.
 <br><br>
@@ -64,7 +64,7 @@ A weekly read-only report: missing episodes, duplicates, no English audio, low b
 <tr>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-genres"><img src="cards/genres.png" height="80" alt="LomboGenres"></a>
+<a href="https://github.com/Lombo-Forge/lombo-genres"><img src="cards/genres-tile.png" height="80" alt="LomboGenres"></a>
 <br><br>
 One collection per genre, so every TV app can browse by genre.
 <br><br>
@@ -75,7 +75,7 @@ One collection per genre, so every TV app can browse by genre.
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-subs"><img src="cards/subs.png" height="80" alt="LomboSubs"></a>
+<a href="https://github.com/Lombo-Forge/lombo-subs"><img src="cards/subs-tile.png" height="80" alt="LomboSubs"></a>
 <br><br>
 Spots titles Bazarr has had no subtitles for in days, and asks it to search again.
 <br><br>
@@ -86,7 +86,7 @@ Spots titles Bazarr has had no subtitles for in days, and asks it to search agai
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-saga"><img src="cards/saga.png" height="80" alt="LomboSaga"></a>
+<a href="https://github.com/Lombo-Forge/lombo-saga"><img src="cards/saga-tile.png" height="80" alt="LomboSaga"></a>
 <br><br>
 Keeps book-series collections filled, from rules you write.
 <br><br>
@@ -106,7 +106,7 @@ Fewer "where's my show?" messages.
 <tr>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-gate"><img src="cards/gate.png" height="80" alt="LomboGate"></a>
+<a href="https://github.com/Lombo-Forge/lombo-gate"><img src="cards/gate-tile.png" height="80" alt="LomboGate"></a>
 <br><br>
 Approves small requests by itself, holds big ones for you, and pauses when space runs low.
 <br><br>
@@ -117,7 +117,7 @@ Approves small requests by itself, holds big ones for you, and pauses when space
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="cards/nudge.png" height="80" alt="LomboNudge"></a>
+<a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="cards/nudge-tile.png" height="80" alt="LomboNudge"></a>
 <br><br>
 Finds approved requests that never arrived, says why, and retries them.
 <br><br>
@@ -128,7 +128,7 @@ Finds approved requests that never arrived, says why, and retries them.
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="cards/farewell.png" height="80" alt="LomboFarewell"></a>
+<a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="cards/farewell-tile.png" height="80" alt="LomboFarewell"></a>
 <br><br>
 A "Leaving soon" row in Jellyfin, and a way for viewers to keep a title longer.
 <br><br>
@@ -148,7 +148,7 @@ For a server you share with friends and family.
 <tr>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-nap"><img src="cards/nap.png" height="80" alt="LomboNap"></a>
+<a href="https://github.com/Lombo-Forge/lombo-nap"><img src="cards/nap-tile.png" height="80" alt="LomboNap"></a>
 <br><br>
 Asks "Still watching?" and stops playback nobody is watching. Each person sets their own limit.
 <br><br>
@@ -159,7 +159,7 @@ Asks "Still watching?" and stops playback nobody is watching. Each person sets t
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-visa"><img src="cards/visa.png" height="80" alt="LomboVisa"></a>
+<a href="https://github.com/Lombo-Forge/lombo-visa"><img src="cards/visa-tile.png" height="80" alt="LomboVisa"></a>
 <br><br>
 Blocks new sign-ins from abroad, with travel windows for the trips you know about.
 <br><br>
@@ -170,7 +170,7 @@ Blocks new sign-ins from abroad, with travel windows for the trips you know abou
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-invite"><img src="cards/invite.png" height="80" alt="LomboInvite"></a>
+<a href="https://github.com/Lombo-Forge/lombo-invite"><img src="cards/invite-tile.png" height="80" alt="LomboInvite"></a>
 <br><br>
 Invite links where a friend picks a name, a PIN and a profile picture.
 <br><br>
@@ -183,7 +183,7 @@ Invite links where a friend picks a name, a PIN and a profile picture.
 <tr>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="cards/wrapped.png" height="80" alt="LomboWrapped"></a>
+<a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="cards/wrapped-tile.png" height="80" alt="LomboWrapped"></a>
 <br><br>
 A monthly and yearly viewing summary, posted to Discord or any webhook.
 <br><br>
@@ -194,7 +194,7 @@ A monthly and yearly viewing summary, posted to Discord or any webhook.
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="cards/hangup.png" height="80" alt="LomboHangup"></a>
+<a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="cards/hangup-tile.png" height="80" alt="LomboHangup"></a>
 <br><br>
 Frees Live TV tuners that Jellyfin keeps open after the viewer has gone.
 <br><br>
@@ -205,7 +205,7 @@ Frees Live TV tuners that Jellyfin keeps open after the viewer has gone.
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-idle"><img src="cards/idle.png" height="80" alt="LomboIdle"></a>
+<a href="https://github.com/Lombo-Forge/lombo-idle"><img src="cards/idle-tile.png" height="80" alt="LomboIdle"></a>
 <br><br>
 Finds accounts nobody has used for months, warns, and can disable them.
 <br><br>
@@ -223,7 +223,7 @@ Finds accounts nobody has used for months, warns, and can disable them.
 <tr>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="cards/shelf.png" height="80" alt="LomboShelf"></a>
+<a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="cards/shelf-tile.png" height="80" alt="LomboShelf"></a>
 <br><br>
 A streaming-style home screen and theme for Jellyfin's web client.
 <br><br>
@@ -234,7 +234,7 @@ A streaming-style home screen and theme for Jellyfin's web client.
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-vault"><img src="cards/vault.png" height="80" alt="LomboVault"></a>
+<a href="https://github.com/Lombo-Forge/lombo-vault"><img src="cards/vault-tile.png" height="80" alt="LomboVault"></a>
 <br><br>
 Encrypted config backups, with a restore drill that proves they restore.
 <br><br>
@@ -245,7 +245,7 @@ Encrypted config backups, with a restore drill that proves they restore.
 </td>
 <td align="center" valign="top" width="33%">
 <br>
-<a href="https://github.com/Lombo-Forge/lombo-jellyfin-template"><img src="cards/template.png" height="80" alt="Template"></a>
+<a href="https://github.com/Lombo-Forge/lombo-jellyfin-template"><img src="cards/template-tile.png" height="80" alt="Template"></a>
 <br><br>
 Start your own Jellyfin companion app: tested and containerised, renamed in one command.
 <br><br>
