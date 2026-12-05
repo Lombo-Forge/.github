@@ -12,7 +12,8 @@ fi
 rc=0; grep -E -f scripts/leak-patterns.txt /dev/null 2>/dev/null || rc=$?
 [ "$rc" -le 1 ] || { echo "Leak check ERROR: scripts/leak-patterns.txt is missing or has a bad pattern." >&2; exit 2; }
 hits=$(printf '%s\n' "$files" | grep -v -e '^scripts/leak-patterns.txt$' -e '^scripts/leak-check.sh$' -e '^LICENSE$' -e '^FUNDING.yml$' \
-  | xargs grep -nIiE -f scripts/leak-patterns.txt || true)
+  | xargs grep -nIiE -f scripts/leak-patterns.txt | grep -v '^profile/README.md:[0-9]*:.*ko-fi\.com/datlombardo' || true)
+# The org page may link the owner's Ko-fi (owner's choice); the handle stays banned everywhere else.
 if [ -n "$hits" ]; then
   printf 'Leak check FAILED. Remove these before publishing:\n%s\n' "$hits" >&2
   exit 1
